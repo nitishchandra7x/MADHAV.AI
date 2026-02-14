@@ -1,0 +1,7 @@
+{
+  "name": "MADHAV: The Mad Scientist",
+  "description": "A chaotic, brilliant AI lab where MADHAV explains your data through mad science, jokes, and kindergarten-level simplicity.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
